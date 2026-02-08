@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanvalerio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+ <audio id="music" loop preload="auto">
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+</audio>
+
+  <!-- Primera sección -->
+  <section>
+    <div class="container fade-in">
+      <h1>Feliz San Valentín</h1>
+      <p>Es un poco random pero como no estoy...</p>
+      <button id="musicBtn" class="music-btn">
+  La creadora de esta página es <strong>SOFI crack</strong>
+  <span>tocá la mejor parte de la oración para un efecto especial</span>
+</button>
+    </div>
+  </section>
+
+  <!-- Segunda sección: Sí / No -->
+  <section>
+    <div class="container fade-in">
+      <h2>¿Querés ser mi Valentín?</h2>
+
+      <div class="buttons">
+        <button class="yes" onclick="sayYes()">Sí</button>
+        <button class="no" id="noBtn">No</button>
+      </div>
+
+      <p id="response"></p>
+      <p id="love"></p>
+    </div>
+  </section>
+
+  <div id="hearts-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
